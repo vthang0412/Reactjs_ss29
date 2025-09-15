@@ -1,0 +1,118 @@
+{
+  "product": [
+    {
+      "id": "1",
+      "product_name": "Áo Thun Unisex",
+      "image": "https://via.placeholder.com/150",
+      "price": 150000,
+      "quantity": 10,
+      "created_at": "2025-09-15"
+    },
+    {
+      "id": "2",
+      "product_name": "Quần Jean Skinny",
+      "image": "https://via.placeholder.com/150",
+      "price": 350000,
+      "quantity": 20,
+      "created_at": "2025-09-10"
+    },
+    {
+      "id": "3",
+      "product_name": "Giày Sneaker",
+      "image": "https://via.placeholder.com/150",
+      "price": 800000,
+      "quantity": 15,
+      "created_at": "2025-09-12"
+    },
+    {
+      "id": "4",
+      "product_name": "Mũ Lưỡi Trai",
+      "image": "https://via.placeholder.com/150",
+      "price": 120000,
+      "quantity": 25,
+      "created_at": "2025-09-08"
+    },
+    {
+      "id": "5",
+      "product_name": "Ba Lô Laptop",
+      "image": "https://via.placeholder.com/150",
+      "price": 450000,
+      "quantity": 5,
+      "created_at": "2025-09-05"
+    }
+  ],
+  "student": [
+    {
+      "id": "1",
+      "student_name": "Phạm Thanh Đạt",
+      "email": "thanhdat123@gmail.com",
+      "address": "Hà Đông, Hà Nội",
+      "phone": "0912345678",
+      "status": true,
+      "created_at": "2025-09-06"
+    },
+    {
+      "id": "2",
+      "student_name": "Nguyễn Quốc Đại",
+      "email": "quocdai@gmail.com",
+      "address": "Cầu Giấy, Hà Nội",
+      "phone": "0938123456",
+      "status": true,
+      "created_at": "2025-09-06"
+    },
+    {
+      "id": "3",
+      "student_name": "Trần Thị Hoa",
+      "email": "tranthihoa@gmail.com",
+      "address": "Thanh Xuân, Hà Nội",
+      "phone": "0978776655",
+      "status": false,
+      "created_at": "2025-09-07"
+    },
+    {
+      "id": "4",
+      "student_name": "Lê Văn Long",
+      "email": "levanlong@gmail.com",
+      "address": "Nam Từ Liêm, Hà Nội",
+      "phone": "0982345567",
+      "status": true,
+      "created_at": "2025-09-07"
+    },
+    {
+      "id": "5",
+      "student_name": "Hoàng Thị Mai",
+      "email": "hoangthimai@gmail.com",
+      "address": "Đống Đa, Hà Nội",
+      "phone": "0903456789",
+      "status": true,
+      "created_at": "2025-09-07"
+    },
+    {
+      "id": 6,
+      "student_name": "Thắng",
+      "email": "vthang@gmail.com",
+      "address": "Bắc Ninh",
+      "phone": "0123456789",
+      "status": true,
+      "created_at": "2025-09-15T16:37:42.937Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "iphone15"
+    },
+    {
+      "id": "2",
+      "name": "iphone16"
+    },
+    {
+      "name": "iphone17",
+      "id": "3"
+    },
+    {
+      "name": "iphone18",
+      "id": "4"
+    }
+  ]
+}
